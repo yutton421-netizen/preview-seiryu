@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>平清水焼 青龍窯｜山形・平清水の窯元</title>
+<meta name="description" content="山形市平清水、千歳山の麓にある平清水焼の窯元、青龍窯。明治の初めから約140年、地元の土と釉薬の原料を使い、早春の雪を思わせる乳白色の釉「残雪」の器を焼いています。作品や購入方法のお問い合わせは、お電話またはメールでどうぞ。">
+<meta name="theme-color" content="#2A2623">
+<meta property="og:type" content="website">
+<meta property="og:title" content="平清水焼 青龍窯｜山形・平清水の窯元">
+<meta property="og:description" content="平清水の土に、早春の雪を焼く。山形市・千歳山の麓で、乳白色の釉「残雪」の器を焼く窯元です。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1525974160448-038dacadcc71?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232A2623'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23EDF0EF' font-family='serif'%3E青%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "平清水焼 青龍窯",
+  "address": { "@type": "PostalAddress", "postalCode": "990-2401", "addressCountry": "JP", "addressRegion": "山形県", "addressLocality": "山形市", "streetAddress": "平清水50-1" },
+  "telephone": "023-631-2828",
+  "email": "seiryugama@gmail.com"
+}
+</script>
+<style>
+:root {
+  /* 色: 鉄を含む土 / 残雪の釉 / 蕗の薹（CTA専用） */
+  --iron: #2A2623;
+  --iron-soft: #5A534D;
+  --snow: #EDF0EF;
+  --snow-soft: #C9CDCB;
+  --bud: #BBC26E;
+  --line-dark: rgba(42, 38, 35, .28);
+  --line-light: rgba(237, 240, 239, .28);
+  /* 書体 */
+  --mincho: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 文字の大きさ（スマホは約8割） */
+  --fs-xl: 45px;
+  --fs-l: 32px;
+  --fs-m: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+  /* 余白・角丸 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo: saturate(.62) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root { --fs-xl: 56px; --fs-l: 40px; --fs-m: 32px; --pad: 40px; --section: 120px; }
+}
+@media (min-width: 1024px) { :root { --fs-s: 24px; } }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--iron); color: var(--iron); font: 400 var(--fs-body)/1.8 var(--sans); line-break: strict; overflow-wrap: anywhere; }
+img, iframe { display: block; width: 100%; border: 0; }
+img { height: 100%; object-fit: cover; filter: var(--photo); background: var(--iron-soft); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: 100%; max-width: calc(1100px + var(--pad) * 2); margin-inline: auto; padding-inline: var(--pad); }
+.section { position: relative; padding-block: var(--section); }
+.section--light { background: var(--snow); color: var(--iron); }
+.section--dark { background: var(--iron); color: var(--snow); }
+.phrase { display: inline-block; }
+
+/* 見出し */
+.heading { margin-bottom: 40px; }
+.heading h2 { font: 500 var(--fs-l)/1.4 var(--mincho); letter-spacing: .08em; }
+.heading__en { display: block; margin-bottom: 16px; font: 500 var(--fs-body)/1.4 var(--mincho); letter-spacing: .04em; }
+h3 { font: 500 var(--fs-s)/1.4 var(--mincho); letter-spacing: .08em; word-break: auto-phrase; }
+
+/* ボタン */
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 64px; padding: 16px 32px; border: 1px solid var(--bud); border-radius: var(--radius); background: var(--bud); color: var(--iron); font-weight: 500; line-height: 1.4; text-decoration: none; transition: background-color .2s, color .2s; }
+.button:hover { background: var(--snow); border-color: var(--iron); }
+.button--line { background: transparent; border-color: currentColor; color: inherit; }
+.button--line:hover { background: var(--snow); color: var(--iron); }
+
+/* ヘッダー */
+.header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--snow); }
+.header__inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; padding-inline: max(var(--pad), env(safe-area-inset-left)); }
+.header a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.header__name { font: 500 16px/1.4 var(--mincho); letter-spacing: .12em; }
+.header__tel { font-size: 14px; letter-spacing: .04em; }
+.header__tel:hover { text-decoration: underline; text-underline-offset: 6px; }
+
+/* ファーストビュー */
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; max-height: 1200px; overflow: hidden; background: var(--iron); color: var(--snow); }
+.hero__photo { position: absolute; inset: 0 0 16%; overflow: hidden; }
+.hero__photo img { object-position: 41% 50%; transform-origin: 70% 60%; animation: slow-zoom 20s ease-out both; }
+.hero__photo::after { content: ""; position: absolute; inset: 0 0 -1px; background: linear-gradient(to top, var(--iron) 0, rgba(42, 38, 35, .8) 14%, rgba(42, 38, 35, 0) 36%), linear-gradient(to right, rgba(42, 38, 35, .72), rgba(42, 38, 35, 0) 52%), linear-gradient(to bottom, rgba(42, 38, 35, .5), rgba(42, 38, 35, 0) 20%); }
+.hero__inner { position: relative; z-index: 1; display: flex; flex-direction: column; justify-content: space-between; height: 100%; padding-top: 80px; padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.hero__cover { display: flex; flex-direction: row-reverse; align-self: flex-start; gap: 16px; margin-left: -4px; }
+.hero__name { writing-mode: vertical-rl; font: 500 clamp(56px, 9svh, 66px)/1 var(--mincho); letter-spacing: .12em; white-space: nowrap; }
+.hero__name small { display: block; margin-right: 4px; font-size: 14px; line-height: 1.6; letter-spacing: .3em; }
+.hero__catch { writing-mode: vertical-rl; padding-top: 4px; font: 500 20px/1.7 var(--mincho); letter-spacing: .14em; white-space: nowrap; }
+.hero__catch span { display: block; }
+.hero__catch span + span { padding-top: 1.5em; }
+.hero__sub { margin-bottom: 16px; }
+.hero .button { width: 100%; }
+@keyframes slow-zoom { to { transform: scale(1.08); } }
+@media (min-width: 768px) {
+  .header__inner { min-height: 88px; }
+  .header__name { font-size: 20px; }
+  .header__tel { font-size: 16px; }
+  .hero { min-height: 600px; }
+  .hero__photo { inset: 0; }
+  .hero__photo img { object-position: 60% 50%; }
+  .hero__photo::after { background: linear-gradient(to top, rgba(42, 38, 35, .92) 0, rgba(42, 38, 35, 0) 44%), linear-gradient(to right, rgba(42, 38, 35, .7), rgba(42, 38, 35, 0) 56%); }
+  .hero__inner { padding-top: 104px; padding-bottom: 40px; }
+  .hero__cover { gap: 32px; }
+  .hero__name { font-size: clamp(88px, 17svh, 168px); }
+  .hero__name small { font-size: 18px; margin-right: 8px; }
+  .hero__catch { font-size: clamp(24px, 4.2svh, 40px); padding-top: 8px; }
+  .hero__sub { max-width: 456px; }
+  .hero .button { width: auto; min-width: 320px; }
+}
+@media (min-width: 768px) and (max-aspect-ratio: 5 / 4) {
+  .hero__photo img { object-position: 32% 50%; }
+  .hero__name { font-size: 112px; }
+  .hero__catch { font-size: 32px; }
+}
+
+/* 選ばれる理由 */
+.reason { display: grid; gap: 24px; margin-top: 64px; }
+.reason__photo { aspect-ratio: 3 / 2; overflow: hidden; }
+.reason__text { border-top: 1px solid var(--line-dark); padding-top: 16px; }
+.reason__no { display: block; margin-bottom: 8px; font: 500 var(--fs-s)/1.4 var(--mincho); letter-spacing: .08em; }
+.reason h3 { margin-bottom: 16px; }
+.glaze { margin-top: 64px; }
+.glaze__pair { display: grid; }
+.glaze__pair img { height: auto; aspect-ratio: 3 / 2; }
+.glaze__text { position: relative; padding-top: 40px; }
+.glaze__name { font: 500 96px/1 var(--mincho); letter-spacing: .08em; margin-bottom: 24px; }
+.glaze__text h3 { margin-bottom: 16px; }
+@media (min-width: 768px) {
+  .reason { grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; margin-top: 96px; }
+  .reason:first-of-type { margin-top: 64px; }
+  .reason--flip { grid-template-columns: 5fr 7fr; }
+  .reason--flip .reason__photo { order: 2; }
+  .glaze { margin-top: 120px; }
+  .glaze__pair { grid-template-columns: 1fr 1fr; }
+  .glaze__text { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; align-items: end; padding-top: 64px; }
+  .glaze__name { font-size: clamp(160px, 21vw, 264px); margin: 0 0 0 -.05em; }
+}
+
+/* 釉際: 白い釉が土に掛かる境目 */
+.glaze-edge { position: absolute; top: -1px; left: 0; width: 220%; height: 40px; fill: var(--snow); }
+@media (min-width: 768px) { .glaze-edge { width: 100%; height: 72px; } }
+
+/* 窯の紹介 */
+.kiln { overflow: hidden; padding-top: calc(var(--section) + 40px); }
+.kiln__wide { aspect-ratio: 4 / 3; overflow: hidden; }
+.kiln__body { display: grid; gap: 40px; margin-top: 40px; }
+.kiln__body h3 { margin-bottom: 16px; }
+.kiln__story > div + div { margin-top: 40px; }
+.kiln__detail { aspect-ratio: 4 / 3; overflow: hidden; }
+@media (min-width: 768px) {
+  .kiln__wide { aspect-ratio: auto; height: min(72vh, 720px); }
+  .kiln__body { grid-template-columns: 5fr 7fr; gap: 64px; margin-top: 64px; align-items: center; }
+  .kiln__detail { position: relative; align-self: start; margin-top: -160px; border: solid var(--iron); border-width: 24px 0 0 24px; }
+}
+
+/* ご案内 */
+.guide__hours { font: 500 var(--fs-xl)/1.4 var(--mincho); letter-spacing: .02em; white-space: nowrap; }
+.guide__closed { font: 500 var(--fs-m)/1.4 var(--mincho); letter-spacing: .04em; }
+.guide__row { border-top: 1px solid var(--line-dark); padding-block: 24px; }
+.guide__row:last-child { border-bottom: 1px solid var(--line-dark); }
+.guide__row dt { font-weight: 500; }
+.guide__actions { display: grid; gap: 16px; margin-top: 40px; }
+@media (min-width: 768px) {
+  .guide__row { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; align-items: baseline; padding-block: 32px; }
+  .guide__actions { display: flex; justify-content: flex-end; }
+}
+
+/* アクセス */
+.access__grid { display: grid; gap: 40px; }
+.access address { font-style: normal; }
+.access__place { margin-bottom: 24px; }
+.access__contact a { display: flex; align-items: center; min-height: 48px; border-top: 1px solid var(--line-light); padding-block: 8px; text-decoration: none; }
+.access__contact a:last-child { border-bottom: 1px solid var(--line-light); }
+.access__contact a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.access__map iframe { height: 360px; background: var(--iron-soft); filter: saturate(.4); }
+@media (min-width: 1024px) {
+  .access__grid { grid-template-columns: 5fr 7fr; gap: 64px; }
+  .access__map iframe { height: 440px; }
+}
+
+/* よくある質問 */
+.faq__item { border-top: 1px solid var(--line-dark); }
+.faq__item:last-child { border-bottom: 1px solid var(--line-dark); }
+.faq__button { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; min-height: 80px; padding-block: 24px; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.faq__mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq__mark::before, .faq__mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .3s ease; }
+.faq__button[aria-expanded="false"] .faq__mark::after { transform: rotate(90deg); }
+.faq__answer { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.faq__answer > p { overflow: hidden; max-width: 720px; }
+.faq__answer > p::after { content: ""; display: block; height: 32px; }
+.faq__button[aria-expanded="false"] + .faq__answer, h3:has([aria-expanded="false"]) + .faq__answer { grid-template-rows: 0fr; visibility: hidden; }
+@media (min-width: 1024px) {
+  .faq__grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; }
+}
+
+/* 最終CTA */
+.closing { overflow: hidden; }
+.closing__photo { position: absolute; inset: 0 0 auto; height: 456px; }
+.closing__photo img { object-position: 74% 50%; }
+.closing__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, var(--iron) 0, rgba(42, 38, 35, 0) 32%); }
+.closing__inner { position: relative; padding-top: 336px; }
+.closing h2 { margin-bottom: 24px; font: 500 var(--fs-l)/1.4 var(--mincho); letter-spacing: .08em; }
+.closing__actions { display: grid; gap: 16px; margin-top: 40px; }
+.closing .button { min-height: 80px; flex-direction: column; }
+.button__detail { font-size: 14px; font-weight: 400; }
+@media (min-width: 768px) {
+  .closing__photo { height: 100%; }
+  .closing__photo::after { background: linear-gradient(to right, rgba(42, 38, 35, .94) 20%, rgba(42, 38, 35, 0) 80%); }
+  .closing__inner { padding-block: 40px; }
+  .closing h2 { font-size: var(--fs-xl); }
+  .closing__actions { width: 320px; }
+}
+
+/* フッター */
+.footer { background: var(--iron); color: var(--snow); padding-block: 64px 40px; }
+.footer__name { margin-bottom: 16px; font: 500 var(--fs-s)/1.4 var(--mincho); letter-spacing: .12em; }
+.footer address { font-style: normal; }
+.footer address a { display: inline-flex; align-items: center; min-height: 44px; margin-right: 24px; }
+.footer__about { margin-top: 24px; font-size: 14px; color: var(--snow-soft); }
+.footer__note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line-light); font-size: var(--fs-note); color: var(--snow-soft); }
+
+/* スマホ固定バー */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; background: var(--bud); padding-bottom: env(safe-area-inset-bottom); transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar.is-shown { transform: none; visibility: visible; }
+.call-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); color: var(--iron); font-weight: 500; text-decoration: none; }
+.call-bar a:focus-visible { outline-offset: -8px; }
+@media (max-width: 767px) { body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); } }
+@media (min-width: 768px) { .call-bar { display: none; } }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .fade.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="header__inner">
+    <a class="header__name" href="#top">青龍窯</a>
+    <a class="header__tel" href="tel:0236312828" aria-label="電話する 023-631-2828">023-631-2828</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <div class="hero__photo">
+      <img src="https://images.unsplash.com/photo-1525974160448-038dacadcc71?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1525974160448-038dacadcc71?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1525974160448-038dacadcc71?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w, https://images.unsplash.com/photo-1525974160448-038dacadcc71?q=80&amp;w=2400&amp;auto=format&amp;fit=crop 2400w"
+        sizes="(max-width: 767px) 200vw, 100vw" width="1600" height="1200" loading="eager" fetchpriority="high"
+        alt="鉄の斑点が浮かぶ乳白色の釉を掛けた徳利と、2つの碗"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container hero__inner">
+      <div class="hero__cover">
+        <h1 class="hero__name"><small>平清水焼 窯元</small>青龍窯</h1>
+        <p class="hero__catch"><span>平清水の土に、</span><span>早春の雪を焼く。</span></p>
+      </div>
+      <div class="hero__bottom">
+        <p class="hero__sub"><span class="phrase">山形市、千歳山の麓。</span><span class="phrase">明治の初めから続く窯元が、</span><span class="phrase">乳白色の釉「残雪」の器を</span><span class="phrase">焼いています。</span></p>
+        <a class="button" href="tel:0236312828">電話で問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section--light" id="reason">
+    <div class="container">
+      <div class="heading fade">
+        <span class="heading__en" lang="en">Reason</span>
+        <h2><span class="phrase">土は平清水。</span><span class="phrase">色は、残り雪。</span></h2>
+      </div>
+      <article class="reason">
+        <div class="reason__photo fade">
+          <img src="https://images.unsplash.com/photo-1590605105526-5c08f63f89aa?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1590605105526-5c08f63f89aa?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1590605105526-5c08f63f89aa?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(max-width: 767px) 100vw, 640px" width="1200" height="800" loading="lazy"
+            alt="ろくろの上で、白い土の小さな器を両手で挽いている手元"
+            onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1595351298020-038700609878?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reason__text fade">
+          <span class="reason__no">01</span>
+          <h3>明治の初めから、約140年</h3>
+          <p>青龍窯の創業は、明治の初めです。数世代にわたり、伝統的な製法と素材を受け継いできました。その手から、多様な器を作り続けています。</p>
+        </div>
+      </article>
+      <article class="reason reason--flip">
+        <div class="reason__photo fade">
+          <img src="https://images.unsplash.com/photo-1520408222757-6f9f95d87d5d?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1520408222757-6f9f95d87d5d?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1520408222757-6f9f95d87d5d?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(max-width: 767px) 100vw, 640px" width="1200" height="800" loading="lazy"
+            alt="釉薬を掛ける前の、土の色をした大小の壺と花器"
+            onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1609881583302-61548332039c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </div>
+        <div class="reason__text fade">
+          <span class="reason__no">02</span>
+          <h3>土も釉薬の原料も、地元のもの</h3>
+          <p>使うのは、地元で採れる土と釉薬の原料です。土は鉄分を多く含みます。平清水の集落にある工房で、この土を器にして焼きます。</p>
+        </div>
+      </article>
+    </div>
+    <article class="glaze">
+      <div class="glaze__pair">
+        <img src="https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w"
+          sizes="(max-width: 767px) 100vw, 50vw" width="1200" height="800" loading="lazy"
+          alt="霧の山裾に針葉樹が並び、手前に白い雪が残る風景"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1478719059408-592965723cbc?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        <img src="https://images.unsplash.com/photo-1525974160448-038dacadcc71?rect=2560,1740,1200,800&amp;q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1525974160448-038dacadcc71?rect=2560,1740,1200,800&amp;q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1525974160448-038dacadcc71?rect=2560,1740,1200,800&amp;q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+          sizes="(max-width: 767px) 100vw, 50vw" width="1200" height="800" loading="lazy"
+          alt="乳白色の釉の下から、鉄の斑点がのぞく碗の肌"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1610701596007-11502861dcfa?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+      </div>
+      <div class="container glaze__text">
+        <p class="glaze__name fade" aria-hidden="true">残雪</p>
+        <div class="reason__text fade">
+          <span class="reason__no">03</span>
+          <h3>釉の名は、「残雪（ざんせつ）」</h3>
+          <p>早春に残る雪を意味する、乳白色の釉です。鉄分の多い地元の土に掛け、長く焼成します。すると、複雑で豊かな表情が生まれます。</p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 窯の紹介 -->
+  <section class="section section--dark kiln" id="kiln">
+    <svg class="glaze-edge" viewBox="0 0 1440 88" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V30C1392 34 1368 26 1322 30C1276 35 1262 62 1226 63C1192 64 1184 38 1140 34C1060 27 1010 40 942 36C900 33 884 46 858 47C826 48 812 30 764 28C690 25 640 38 590 40C548 42 536 82 498 83C462 84 456 48 414 42C352 33 300 40 246 34C206 30 190 52 160 52C128 52 116 30 76 28C44 26 20 32 0 30Z"/></svg>
+    <div class="container">
+      <div class="heading fade">
+        <span class="heading__en" lang="en">Kiln</span>
+        <h2><span class="phrase">約150年、</span><span class="phrase">この里は土を焼く。</span></h2>
+      </div>
+    </div>
+    <div class="kiln__wide fade">
+      <img src="https://images.unsplash.com/photo-1595351298020-038700609878?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1595351298020-038700609878?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1595351298020-038700609878?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="100vw" width="1600" height="1067" loading="lazy"
+        alt="回るろくろと、泥の付いた木べらやスポンジが並ぶ作業台"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1590605105526-5c08f63f89aa?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container kiln__body">
+      <div class="kiln__story fade">
+        <div>
+          <h3>江戸の終わりに始まった焼き物</h3>
+          <p>平清水焼は、江戸時代の終わり頃から続きます。青龍窯の工房があるのは、千歳山の麓。平清水の集落の中です。</p>
+        </div>
+        <div>
+          <h3>手に馴染み、長く使える器を</h3>
+          <p>目指すのは、手に心地よく馴染む器です。長く使い続けられることも、大切にしています。</p>
+        </div>
+      </div>
+      <div class="kiln__detail fade">
+        <img src="https://images.unsplash.com/photo-1609881583302-61548332039c?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=bottom"
+          srcset="https://images.unsplash.com/photo-1609881583302-61548332039c?q=80&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=bottom 800w, https://images.unsplash.com/photo-1609881583302-61548332039c?q=80&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop&amp;crop=bottom 1200w"
+          sizes="(max-width: 767px) 100vw, 600px" width="1200" height="900" loading="lazy"
+          alt="赤茶色の土の鉢を、ろくろの上で仕上げる手元"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1520408222757-6f9f95d87d5d?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+      </div>
+    </div>
+  </section>
+
+  <!-- ご案内 -->
+  <section class="section section--light" id="guide">
+    <div class="container">
+      <div class="heading fade">
+        <span class="heading__en" lang="en">Guide</span>
+        <h2><span class="phrase">器のことは、</span><span class="phrase">窯に直接聞ける。</span></h2>
+      </div>
+      <dl class="fade">
+        <div class="guide__row"><dt>営業時間</dt><dd class="guide__hours">9:00〜18:00</dd></div>
+        <div class="guide__row"><dt>定休日</dt><dd class="guide__closed">第2・第4火曜日</dd></div>
+        <div class="guide__row"><dt>作品の価格・購入方法</dt><dd>電話またはメールでお問い合わせください。</dd></div>
+      </dl>
+      <div class="guide__actions fade">
+        <a class="button" href="tel:0236312828">電話で価格を聞く</a>
+        <a class="button button--line" href="mailto:seiryugama@gmail.com">メールで価格を聞く</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section--dark access" id="access">
+    <div class="container access__grid">
+      <div class="fade">
+        <div class="heading">
+          <span class="heading__en" lang="en">Access</span>
+          <h2><span class="phrase">山形駅から</span><span class="phrase">車で約15分、</span><span class="phrase">千歳山の麓へ。</span></h2>
+        </div>
+        <address>
+          <p class="access__place">〒990-2401<br>山形県山形市平清水50-1</p>
+          <div class="access__contact">
+            <a href="tel:0236312828">023-631-2828</a>
+            <a href="mailto:seiryugama@gmail.com">seiryugama@gmail.com</a>
+            <a href="https://maps.google.com/maps?q=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E5%B1%B1%E5%BD%A2%E5%B8%82%E5%B9%B3%E6%B8%85%E6%B0%B450-1" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+          </div>
+        </address>
+      </div>
+      <div class="access__map fade">
+        <iframe src="https://maps.google.com/maps?q=%E5%B1%B1%E5%BD%A2%E7%9C%8C%E5%B1%B1%E5%BD%A2%E5%B8%82%E5%B9%B3%E6%B8%85%E6%B0%B450-1&amp;output=embed" width="640" height="440" loading="lazy" title="青龍窯（山形県山形市平清水50-1）の地図" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section--light" id="faq">
+    <div class="container faq__grid">
+      <div class="heading fade">
+        <span class="heading__en" lang="en">Questions</span>
+        <h2><span class="phrase">訪ねる前の、</span><span class="phrase">3つの疑問。</span></h2>
+      </div>
+      <div class="fade">
+        <div class="faq__item">
+          <h3><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-1">作品はどこで買えますか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__answer" id="faq-1"><p>電話かメールで、窯にお問い合わせください。価格と購入方法は、このサイトに載せていないためです。</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-2">工房の見学はできますか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__answer" id="faq-2"><p>まず電話でお問い合わせください。見学の詳細は、窯で確認が必要なためです。営業は9:00〜18:00、第2・第4火曜日は休みです。</p></div>
+        </div>
+        <div class="faq__item">
+          <h3><button class="faq__button" type="button" aria-expanded="true" aria-controls="faq-3">営業時間はいつですか？<span class="faq__mark" aria-hidden="true"></span></button></h3>
+          <div class="faq__answer" id="faq-3"><p>9:00〜18:00です。第2・第4火曜日は定休日のため、お休みします。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="section section--dark closing" id="contact">
+    <div class="closing__photo">
+      <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-width: 767px) 200vw, 100vw" width="1600" height="1067" loading="lazy"
+        alt="薄暗い部屋に並ぶ白い花器3つと、乾いた芥子の実"
+        onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1525974160448-038dacadcc71?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container closing__inner">
+      <h2 class="fade"><span class="phrase">平清水の土に、</span><br><span class="phrase">早春の雪を焼く。</span></h2>
+      <p class="fade">気になる器のこと、訪ねる日のこと。<br>電話かメールで、お聞かせください。</p>
+      <div class="closing__actions fade">
+        <a class="button" href="tel:0236312828">電話で問い合わせる<span class="button__detail">023-631-2828</span></a>
+        <a class="button button--line" href="mailto:seiryugama@gmail.com">メールで問い合わせる<span class="button__detail">seiryugama@gmail.com</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer__name">青龍窯</p>
+    <address>
+      <p>〒990-2401 <span class="phrase">山形県山形市平清水50-1</span></p>
+      <a href="tel:0236312828">023-631-2828</a>
+      <a href="mailto:seiryugama@gmail.com">seiryugama@gmail.com</a>
+    </address>
+    <p class="footer__about">このサイトは平清水焼 青龍窯の紹介ページです。<span class="phrase">写真はイメージです。</span></p>
+    <p class="footer__note">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ固定バー -->
+<div class="call-bar" id="call-bar"><a href="tel:0236312828">電話する</a></div>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+
+  // アコーディオン（JavaScriptが動かない環境では開いたまま表示）
+  document.querySelectorAll('.faq__button').forEach(function (button) {
+    button.setAttribute('aria-expanded', 'false');
+    button.addEventListener('click', function () {
+      button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+    });
+  });
+
+  var bar = document.getElementById('call-bar');
+  var fades = document.querySelectorAll('.fade');
+  if (!('IntersectionObserver' in window)) {
+    bar.classList.add('is-shown');
+    fades.forEach(function (el) { el.classList.add('is-visible'); });
+    return;
+  }
+
+  // 固定バー: ファーストビューを過ぎたら表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-shown', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById('hero'));
+
+  // フェードイン: 同時に入った要素を0.1秒ずつずらす
+  var fader = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-visible');
+      fader.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fader.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
